@@ -6,7 +6,7 @@
 ### PROPRIEDADES
 
 * protected static $usages
-> Propriedade estática
+_Propriedade estática para o objeto usage ativo._
 
 ### MÉTODOS
 
