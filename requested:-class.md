@@ -1,16 +1,14 @@
-## **requested**
-
 * version 1.0.0
 
 _Trata a requisição para a identificação de parâmetros necessários ao roteamento e permite o carregamento do arquivo responsável desse roteamento._
 
-### PROPRIEDADES
+## PROPRIEDADES
 
 * protected static $usages
 
 _Propriedade estática para o objeto 'usage' ativo._
 
-### MÉTODOS
+## MÉTODOS
 
 * public static function usages(usagesInterface $usages = null): usagesInterface
 
