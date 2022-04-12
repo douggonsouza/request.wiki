@@ -2,7 +2,7 @@
 
 * _Coleção de funções tradutoras regex._
 
-## MÉTODOS
+### MÉTODOS
 
 > words(): array
 
