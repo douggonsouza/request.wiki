@@ -1,6 +1,6 @@
 * versão 1.0.0
 
-_Coleção de funções tradutoras regex._
+> _Coleção de funções tradutoras regex._
 
 ### MÉTODOS
 
