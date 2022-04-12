@@ -1,12 +1,12 @@
-* versão 1.0.0
+> versão 1.0.0
 
-> _Coleção de funções tradutoras regex._
+* _Coleção de funções tradutoras regex._
 
 ### MÉTODOS
 
-* words(): array
+> words(): array
 
-> _Lista traduções regex para a classe._
+* _Lista traduções regex para a classe._
 
 * _number(string $text): string
 
