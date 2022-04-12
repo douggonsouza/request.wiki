@@ -2,13 +2,13 @@
 
 * _Trata a requisição para a identificação de parâmetros necessários ao roteamento e permite o carregamento do arquivo responsável desse roteamento._
 
-## PROPRIEDADES
+### PROPRIEDADES
 
 > $usages (static)
 
 * _Propriedade estática para o objeto 'usage' ativo._
 
-## MÉTODOS
+### MÉTODOS
 
 > usages(usagesInterface $usages = null): usagesInterface (static)
 
