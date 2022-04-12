@@ -4,22 +4,22 @@ _Coleção de funções tradutoras regex._
 
 ### MÉTODOS
 
-* public words(): array
+* words(): array
 
 _Lista traduções regex para a classe._
 
-* public _number(string $text): string
+* _number(string $text): string
 
 _Regex para a palavra _number._
 
-* public _char(string $text): string
+* _char(string $text): string
 
 _Regex para a palavra _char._
 
-* public _alfanumeric(string $text): string
+* _alfanumeric(string $text): string
 
 _Regex para a palavra _alfanumeric._
 
-* public _string(string $text): string
+* _string(string $text): string
 
 _Regex para a palavra _string._
