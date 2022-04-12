@@ -1,23 +1,25 @@
 * versão 1.0.0
 
-Coleção de funções tradutoras regex
+_Coleção de funções tradutoras regex._
 
-public function words(): array
+### MÉTODOS
 
-Lista traduções regex para a classe
+* public function words(): array
 
-public function _number(string $text): string
+_Lista traduções regex para a classe._
 
-Regex para a palavra _number
+* public function _number(string $text): string
 
-public function _char(string $text): string
+_Regex para a palavra _number._
 
-Regex para a palavra _char
+* public function _char(string $text): string
 
-public function _alfanumeric(string $text): string
+_Regex para a palavra _char._
 
-Regex para a palavra _alfanumeric
+* public function _alfanumeric(string $text): string
 
-public function _string(string $text): string
+_Regex para a palavra _alfanumeric._
 
-Regex para a palavra _string
+* public function _string(string $text): string
+
+_Regex para a palavra _string._
