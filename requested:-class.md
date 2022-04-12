@@ -1,29 +1,29 @@
-* version 1.0.0
+> version 1.0.0
 
-_Trata a requisição para a identificação de parâmetros necessários ao roteamento e permite o carregamento do arquivo responsável desse roteamento._
+* _Trata a requisição para a identificação de parâmetros necessários ao roteamento e permite o carregamento do arquivo responsável desse roteamento._
 
 ## PROPRIEDADES
 
-* protected static $usages
+> $usages (static)
 
-_Propriedade estática para o objeto 'usage' ativo._
+* _Propriedade estática para o objeto 'usage' ativo._
 
 ## MÉTODOS
 
-* public static function usages(usagesInterface $usages = null): usagesInterface
+> usages(usagesInterface $usages = null): usagesInterface (static)
 
-_Defini o objeto 'usage' a ser utilizado._
+* _Defini o objeto 'usage' a ser utilizado._
 
-* public static function routing(): void
+> routing(): void (static)
 
-_Carrega arquivo configurado como responsável pelo roteamento da requisição._
+* _Carrega arquivo configurado como responsável pelo roteamento da requisição._
 
-* public function parameters(array $folders): self
+> parameters(array $folders): self
 
-_Obrigatória na interface essa função executa a sequencia básica._
+* _Obrigatória na interface essa função executa a sequencia básica._
     
-* public static function getUsages(): usagesInterface
+> getUsages(): usagesInterface (static)
 
-_Expõe a propriedade usage._
+* _Expõe a propriedade usage._
 
 
