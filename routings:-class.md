@@ -4,7 +4,7 @@
 
 ### MÉTODOS
 
-> add(string $identification, string $routing): void (static)
+> add(string, string): void (static)
 
 * Adiciona roteamento ao array de routes
 
