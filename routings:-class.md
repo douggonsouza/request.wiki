@@ -1,13 +1,13 @@
 > versão 1.0.0
 
-* Classe abstrata do armazenamento parâmetros das classes de roteamento
+* _Classe abstrata do armazenamento parâmetros das classes de roteamento_
 
 ### MÉTODOS
 
 > add(string, string): void (static)
 
-* Adiciona roteamento ao array de routes
+* _Adiciona roteamento ao array de routes_
 
 > get(): array (static)
 
-* Expõe o array de routes
+* _Expõe o array de routes_
