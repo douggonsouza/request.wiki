@@ -8,18 +8,18 @@
 
 * _Lista traduções regex para a classe._
 
-> _number(string $text): string
+> _number(string): string
 
 * _Regex para a palavra _number._
 
-> _char(string $text): string
+> _char(string): string
 
 * _Regex para a palavra _char._
 
-> _alfanumeric(string $text): string
+> _alfanumeric(string): string
 
 * _Regex para a palavra _alfanumeric._
 
-> _string(string $text): string
+> _string(string): string
 
 * _Regex para a palavra _string._
