@@ -3,12 +3,6 @@
 * _Trata a requisição para a identificação de parâmetros necessários ao roteamento e permite o carregamento do arquivo responsável desse roteamento._
 * _Implementa a interface usagesInterface_
 
-### PROPRIEDADES
-
-> $usages (static)
-
-* _Propriedade estática para o objeto 'usage' ativo._
-
 ### MÉTODOS
 
 > usages(usagesInterface = null): usagesInterface (static)
