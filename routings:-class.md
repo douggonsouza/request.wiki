@@ -1,6 +1,7 @@
 > versão 1.0.0
 
 * _Classe abstrata do armazenamento parâmetros das classes de roteamento_
+* _Implementa a interface routingsInterface_
 
 ### MÉTODOS
 
