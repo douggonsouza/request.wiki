@@ -9,7 +9,7 @@
 
 * _Defini o objeto 'usage' a ser utilizado._
 
-> routing(): void (static)
+> routing(usagesInterface = null): void (static)
 
 * _Carrega arquivo configurado como responsável pelo roteamento da requisição._
 
