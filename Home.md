@@ -2,11 +2,11 @@
 
 ## REQUESTED
 
-_A classe abstrata 'requested', através das suas funções recebe a implementação de um objeto do tipo UsagesInterface, responsável pela identificação do arquivo de roteamento da requisição e o carrega._
+_A classe abstrata 'requested', recebe a implementação de um objeto do tipo UsagesInterface, responsável pela identificação do arquivo de roteamento para a requisição e uma séria de outros parâmetros da requisição e do ambiente, além de permitir à classe 'requested' o carregamento do roteamento conforme a palavra definida na requisição._
 
 ## USAGES
 
-_Iniciado com um objeto do tipo 'dicionaryInterface', responsável pela tradução 'regex' para a configuração de 'routes' e o array de roteamentos exposto pelo objeto 'routings', carrega uma séria de parâmetros da requisição e do ambiente e roteamento a serem utilizados pela aplicação._
+_Iniciado com um objeto do tipo 'dicionaryInterface', responsável pela palavras da tradução 'regex' das 'routes', e o array de roteamentos da aplicação armazenados no objeto 'routings', carrega uma séria de parâmetros da requisição e do ambiente e roteamento a serem utilizados pela aplicação._
 
 ## ROUTINGS
 
